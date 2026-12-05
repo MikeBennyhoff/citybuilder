@@ -19,6 +19,10 @@ A city-building and war game for Windows. Play it yourself, play against a strat
 
 Windows 64-bit. The programs are signed by Bennyhoff Products And Services LLC. Windows may still warn about a new download.
 
+## Learn data analysis with your game
+
+The game keeps its history in a file you can analyze. Free course, six short lessons, no sign-in: [Play a city, then analyze it](https://bps-corp.com/Training/CityBuilder).
+
 ## Good to know
 
 - This is an early version (0.2.1), tried on one Windows 11 PC.
