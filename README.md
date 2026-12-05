@@ -12,7 +12,7 @@ A city-building and war game for Windows. Play it yourself, play against a strat
 
 ## Run it
 
-1. Download `CityBuilder-0.2.0-win-x64.zip` and unzip it.
+1. Download `CityBuilder-0.2.1-win-x64.zip` and unzip it.
 2. Run `CityBuilder.Game.exe`. Nothing to install.
 3. To play against a strategy file or write one, read `docs\STRATEGY.md`. Scores: [the leaderboard](https://bps-corp.com/Free/CityBuilderBoard).
 4. To let an AI play, read `docs\README-AI.md` in the unzipped folder.
@@ -21,7 +21,7 @@ Windows 64-bit. The programs are signed by Bennyhoff Products And Services LLC. 
 
 ## Good to know
 
-- This is an early version (0.2.0), tried on one Windows 11 PC.
+- This is an early version (0.2.1), tried on one Windows 11 PC.
 - Saves and game history are kept in `%LOCALAPPDATA%\CityBuilder`. Set `CITYBUILDER_HOME` to use another folder.
 - The AI features need a model you provide: your own API key (which may cost money) or a local server such as Ollama.
 - A bot you run is an ordinary program on your computer. Run only bots you trust.
